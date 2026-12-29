@@ -1,0 +1,98 @@
+{
+ "tum_ornek_oyu": {
+  "ornek_sayisi": 5,
+  "dogru": 537,
+  "n": 809,
+  "dogruluk": 0.6637824474660075,
+  "wilson95": [
+   0.6305221453734334,
+   0.695494633295375
+  ]
+ },
+ "modeller": {
+  "opd2_t0": {
+   "n": 809,
+   "dogru": 462,
+   "dogruluk": 0.5710754017305315,
+   "wilson95": [
+    0.5367134442292447,
+    0.6047655351930683
+   ],
+   "cevapsiz": 70,
+   "kesilen": 70,
+   "ort_token": 307.6,
+   "sicaklik": 0.0,
+   "dtype": "float16"
+  },
+  "tum_ornek_s1": {
+   "n": 809,
+   "dogru": 427,
+   "dogruluk": 0.5278121137206427,
+   "wilson95": [
+    0.4933601867521595,
+    0.562001153021789
+   ],
+   "cevapsiz": 117,
+   "kesilen": 114,
+   "ort_token": 358.8,
+   "sicaklik": 0.7,
+   "dtype": "float16"
+  },
+  "tum_ornek_s2": {
+   "n": 809,
+   "dogru": 450,
+   "dogruluk": 0.5562422744128553,
+   "wilson95": [
+    0.5218201341818554,
+    0.5901327973610184
+   ],
+   "cevapsiz": 118,
+   "kesilen": 119,
+   "ort_token": 358.8,
+   "sicaklik": 0.7,
+   "dtype": "float16"
+  },
+  "tum_ornek_s3": {
+   "n": 809,
+   "dogru": 460,
+   "dogruluk": 0.5686032138442522,
+   "wilson95": [
+    0.5342290804556744,
+    0.6023288909867321
+   ],
+   "cevapsiz": 104,
+   "kesilen": 102,
+   "ort_token": 346.0,
+   "sicaklik": 0.7,
+   "dtype": "float16"
+  },
+  "tum_ornek_s4": {
+   "n": 809,
+   "dogru": 430,
+   "dogruluk": 0.5315203955500618,
+   "wilson95": [
+    0.4970660236040386,
+    0.5656768281397698
+   ],
+   "cevapsiz": 106,
+   "kesilen": 104,
+   "ort_token": 347.0,
+   "sicaklik": 0.7,
+   "dtype": "float16"
+  },
+  "tum_ornek_s5": {
+   "n": 809,
+   "dogru": 451,
+   "dogruluk": 0.5574783683559951,
+   "wilson95": [
+    0.5230600667246745,
+    0.5913533688081525
+   ],
+   "cevapsiz": 102,
+   "kesilen": 99,
+   "ort_token": 342.3,
+   "sicaklik": 0.7,
+   "dtype": "float16"
+  }
+ }
+}

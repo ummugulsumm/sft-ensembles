@@ -1,0 +1,355 @@
+{
+ "parmak_izi": "76e50818fcc2",
+ "gpu": "Tesla T4",
+ "motor": [
+  "--motor",
+  "vllm",
+  "--dtype",
+  "float16"
+ ],
+ "opd_hp": {
+  "epok": 1,
+  "batch": 16,
+  "mikro": 1,
+  "maks_yeni": 512,
+  "sicaklik": 1.0,
+  "lr": 5e-05,
+  "isinma": 3,
+  "yazdir": 1,
+  "maks_dakika": 60,
+  "dtype": "float32"
+ },
+ "rapor": {
+  "referans": "base_3ornek",
+  "tablo": {
+   "base_0ornek": {
+    "genel": 0.2633,
+    "Calculation Modules": 0.3095,
+    "Combinatorics": 0.1818,
+    "Counting Modules": 0.2323,
+    "Number Theory Modules": 0.2,
+    "Word Problem Modules": 0.2759
+   },
+   "base_3ornek": {
+    "genel": 0.3795,
+    "Calculation Modules": 0.4728,
+    "Combinatorics": 0.2424,
+    "Counting Modules": 0.2929,
+    "Number Theory Modules": 0.3067,
+    "Word Problem Modules": 0.3517
+   },
+   "birlesim_t0": {
+    "genel": 0.5501,
+    "Calculation Modules": 0.6275,
+    "Combinatorics": 0.3788,
+    "Counting Modules": 0.404,
+    "Number Theory Modules": 0.5,
+    "Word Problem Modules": 0.5931
+   },
+   "opd_t0": {
+    "genel": 0.5303,
+    "Calculation Modules": 0.5817,
+    "Combinatorics": 0.3182,
+    "Counting Modules": 0.4848,
+    "Number Theory Modules": 0.5,
+    "Word Problem Modules": 0.5655
+   },
+   "talimatli_sohbet": {
+    "genel": 0.4771,
+    "Calculation Modules": 0.5903,
+    "Combinatorics": 0.1818,
+    "Counting Modules": 0.3838,
+    "Number Theory Modules": 0.38,
+    "Word Problem Modules": 0.5034
+   },
+   "tum_t0": {
+    "genel": 0.5735,
+    "Calculation Modules": 0.616,
+    "Combinatorics": 0.4394,
+    "Counting Modules": 0.5354,
+    "Number Theory Modules": 0.5133,
+    "Word Problem Modules": 0.6207
+   },
+   "uzman_calculation_t0": {
+    "genel": 0.5216,
+    "Calculation Modules": 0.6361,
+    "Combinatorics": 0.2576,
+    "Counting Modules": 0.3737,
+    "Number Theory Modules": 0.42,
+    "Word Problem Modules": 0.5724
+   },
+   "uzman_combinatorics_t0": {
+    "genel": 0.5389,
+    "Calculation Modules": 0.5817,
+    "Combinatorics": 0.3182,
+    "Counting Modules": 0.5455,
+    "Number Theory Modules": 0.48,
+    "Word Problem Modules": 0.5931
+   },
+   "uzman_counting_t0": {
+    "genel": 0.5365,
+    "Calculation Modules": 0.5874,
+    "Combinatorics": 0.3333,
+    "Counting Modules": 0.4747,
+    "Number Theory Modules": 0.5,
+    "Word Problem Modules": 0.5862
+   },
+   "uzman_number_t0": {
+    "genel": 0.4994,
+    "Calculation Modules": 0.5759,
+    "Combinatorics": 0.2424,
+    "Counting Modules": 0.4242,
+    "Number Theory Modules": 0.4733,
+    "Word Problem Modules": 0.5103
+   },
+   "uzman_word_t0": {
+    "genel": 0.5253,
+    "Calculation Modules": 0.596,
+    "Combinatorics": 0.3636,
+    "Counting Modules": 0.404,
+    "Number Theory Modules": 0.4467,
+    "Word Problem Modules": 0.5931
+   }
+  },
+  "kural_denetimi": {
+   "birlesim_t0": {
+    "olcut": "genel",
+    "fark": 0.1706,
+    "mcnemar_p": 0.0,
+    "artis": true
+   },
+   "opd_t0": {
+    "olcut": "genel",
+    "fark": 0.1508,
+    "mcnemar_p": 0.0,
+    "artis": true
+   },
+   "tum_t0": {
+    "olcut": "genel",
+    "fark": 0.1941,
+    "mcnemar_p": 0.0,
+    "artis": true
+   },
+   "uzman_calculation_t0": {
+    "olcut": "kendi konusu: Calculation Modules",
+    "fark": 0.1633,
+    "mcnemar_p": 0.0,
+    "artis": true
+   },
+   "uzman_combinatorics_t0": {
+    "olcut": "kendi konusu: Combinatorics",
+    "fark": 0.0758,
+    "mcnemar_p": 0.4049,
+    "artis": true
+   },
+   "uzman_counting_t0": {
+    "olcut": "kendi konusu: Counting Modules",
+    "fark": 0.1818,
+    "mcnemar_p": 0.0051,
+    "artis": true
+   },
+   "uzman_number_t0": {
+    "olcut": "kendi konusu: Number Theory Modules",
+    "fark": 0.1667,
+    "mcnemar_p": 0.001,
+    "artis": true
+   },
+   "uzman_word_t0": {
+    "olcut": "kendi konusu: Word Problem Modules",
+    "fark": 0.2414,
+    "mcnemar_p": 0.0,
+    "artis": true
+   }
+  }
+ },
+ "ek": {
+  "base_0ornek": {
+   "n": 809,
+   "dogru": 213,
+   "dogruluk": 0.26328800988875156,
+   "wilson95": [
+    0.23410875544631868,
+    0.29470473047763013
+   ],
+   "cevapsiz": 400,
+   "kesilen": 358,
+   "ort_token": 572.1,
+   "sure_sn": 313.5,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "base_3ornek": {
+   "n": 809,
+   "dogru": 307,
+   "dogruluk": 0.3794808405438813,
+   "wilson95": [
+    0.34668559949713107,
+    0.413415261482425
+   ],
+   "cevapsiz": 118,
+   "kesilen": 114,
+   "ort_token": 189.8,
+   "sure_sn": 247.6,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "birlesim_t0": {
+   "n": 809,
+   "dogru": 445,
+   "dogruluk": 0.5500618046971569,
+   "wilson95": [
+    0.5156236644999723,
+    0.5840267470931351
+   ],
+   "cevapsiz": 90,
+   "kesilen": 89,
+   "ort_token": 320.0,
+   "sure_sn": 208.3,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "opd_t0": {
+   "n": 809,
+   "dogru": 429,
+   "dogruluk": 0.5302843016069221,
+   "wilson95": [
+    0.49583053444570757,
+    0.5644518133081474
+   ],
+   "cevapsiz": 119,
+   "kesilen": 121,
+   "ort_token": 358.2,
+   "sure_sn": 231.3,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "talimatli_sohbet": {
+   "n": 809,
+   "dogru": 386,
+   "dogruluk": 0.47713226205191595,
+   "wilson95": [
+    0.44290268759349105,
+    0.5115779885923735
+   ],
+   "cevapsiz": 288,
+   "kesilen": 288,
+   "ort_token": 645.8,
+   "sure_sn": 388.0,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "tum_t0": {
+   "n": 809,
+   "dogru": 464,
+   "dogruluk": 0.5735475896168108,
+   "wilson95": [
+    0.539198670239578,
+    0.6072013171626415
+   ],
+   "cevapsiz": 104,
+   "kesilen": 106,
+   "ort_token": 346.0,
+   "sure_sn": 214.5,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "uzman_calculation_t0": {
+   "n": 809,
+   "dogru": 422,
+   "dogruluk": 0.5216316440049443,
+   "wilson95": [
+    0.4871879921154489,
+    0.5558708277087332
+   ],
+   "cevapsiz": 112,
+   "kesilen": 111,
+   "ort_token": 357.3,
+   "sure_sn": 222.3,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "uzman_combinatorics_t0": {
+   "n": 809,
+   "dogru": 436,
+   "dogruluk": 0.5389369592088998,
+   "wilson95": [
+    0.5044833792310467,
+    0.5730224964524812
+   ],
+   "cevapsiz": 62,
+   "kesilen": 61,
+   "ort_token": 292.2,
+   "sure_sn": 196.0,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "uzman_counting_t0": {
+   "n": 809,
+   "dogru": 434,
+   "dogruluk": 0.5364647713226205,
+   "wilson95": [
+    0.5020100846073962,
+    0.5705747830962252
+   ],
+   "cevapsiz": 86,
+   "kesilen": 85,
+   "ort_token": 314.3,
+   "sure_sn": 204.3,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "uzman_number_t0": {
+   "n": 809,
+   "dogru": 404,
+   "dogruluk": 0.49938195302843014,
+   "wilson95": [
+    0.4650114508501914,
+    0.5337582971548319
+   ],
+   "cevapsiz": 119,
+   "kesilen": 119,
+   "ort_token": 348.1,
+   "sure_sn": 215.7,
+   "motor": "vllm",
+   "dtype": "float16"
+  },
+  "uzman_word_t0": {
+   "n": 809,
+   "dogru": 425,
+   "dogruluk": 0.5253399258343634,
+   "wilson95": [
+    0.49089067929311203,
+    0.55954965250093
+   ],
+   "cevapsiz": 94,
+   "kesilen": 96,
+   "ort_token": 325.2,
+   "sure_sn": 207.3,
+   "motor": "vllm",
+   "dtype": "float16"
+  }
+ },
+ "ciftler": {
+  "tum_t0__opd_t0": {
+   "n": 809,
+   "yalniz_a": 139,
+   "yalniz_b": 104,
+   "fark": -0.04326328800988875,
+   "mcnemar_p": 0.028967494402106258
+  },
+  "tum_t0__birlesim_t0": {
+   "n": 809,
+   "yalniz_a": 129,
+   "yalniz_b": 110,
+   "fark": -0.023485784919653894,
+   "mcnemar_p": 0.24423531796411055
+  },
+  "birlesim_t0__opd_t0": {
+   "n": 809,
+   "yalniz_a": 111,
+   "yalniz_b": 95,
+   "fark": -0.019777503090234856,
+   "mcnemar_p": 0.29596014754464084
+  }
+ }
+}
